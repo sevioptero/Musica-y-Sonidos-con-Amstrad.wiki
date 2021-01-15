@@ -17,5 +17,5 @@
 * [Apéndice D: Parámetros de la envolvente de tono](Apendice-D.-Parametros-de-la-envolvente-de-tono).
 * [Apendice E: Tabla de notas, frecuencias y números de tono](Apendice-E.-Tabla-de-notas-frecuencias-y-numeros-de-tono).
 * [Apéndice F: El generador de sonido: notas técnicas](Apendice-F.-El-generador-de-sonido.-Notas-tecnicas).
-* [Programas](Programas.md).
+* [Programas](Programas).
 
