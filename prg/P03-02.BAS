@@ -1,0 +1,4 @@
+10 ENV 15,43,-68,3
+20 FOR volumen=0 TO 7
+30 SOUND 1,478,25,volumen,15,0,0
+40 NEXT
